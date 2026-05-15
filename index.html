@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto JQuery</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="boxFormulario">
+        <form action="" method="post">
+            <label for="tarefa">Tarefa</label>
+            <input type="text" name="tarefa" id="tarefa">
+
+            <label for="descricao">Descrição da atividade</label>
+            <textarea name="descricao" id="descricao"></textarea>
+
+            <div class="boxCampoSelecao">
+                <label for="prioridade">Prioridade de execução</label>
+                <select name="prioridade" id="prioridade">
+                <option value="">Selecione</option>
+                <option value="baixa">Baixa</option>
+                <option value="media">Média</option>
+                <option value="alta">Alta</option>
+            </select>
+
+            <label for="data">Data de Acolhimento</label>
+            <input type="date" name="data" id="data">
+
+            <label for="data">Data Limite</label>
+            <input type="date" name="data" id="data">
+
+            <label for="status">Status</label>
+            <select name="status" id="status">
+                <option value="pendente">Pendente</option>
+                <option value="concluida">Concluída</option>
+            </select>
+        </div>
+
+        <div id="areaObservacao"></div>
+
+        <div class="botoes">
+          <button type="button" id="btnObservacao">+ Observação</button>
+          <button type="submit">Concluir</button>
+        </div>
+
+        </form>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+    
+</body>
+</html>
